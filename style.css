@@ -1,0 +1,44 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+h1 {
+  color: #777;
+  text-align: center;
+}
+
+.container {
+  width: 90%;
+  margin: 50px auto; 
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  background-color: white;
+}
+
+.card {
+  position: relative;
+  text-align: center;
+  height: 100px;
+  line-height: 100px;
+  background-color: whitesmoke; 
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.card::after {
+  content: "";
+  position: absolute;
+  background-color: black;
+  height: 100px;
+  width: 100%;
+  z-index: 10;
+  right: 0;
+}
+
+.reveal.card::after {
+  right: 100%
+}
+
